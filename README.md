@@ -1,12 +1,32 @@
-# React + Vite
+ Smart Resume Analyzer
+ 
+A full-stack web application that analyzes resumes using Gemini LLM and provides instant feedback and improvement suggestions. Built with React, FastAPI, and Docker, this tool helps job seekers refine their resumes with AI-powered insights.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ Features
+PDF Resume Upload — Upload any `.pdf` resume for analysis
+Resume Parsing— Extracts key fields like name, email, skills, experience, and education
+LLM Analysis — Uses Gemini to evaluate resume quality and suggest improvements
+Error Handling— Graceful handling of empty files, malformed resumes, and LLM failures
+Structured Output** — Displays extracted data and LLM feedback in clean UI cards
 
-Currently, two official plugins are available:
+Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+| Frontend | Backend | AI Integration | DevOps |
+React    | FastAPI | Gemini LLM     | Docker |
+| Vite     | Python  | Prompt Engineering | Railway / Render |
+| Axios    | Uvicorn |                | GitHub |
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Local Setup Instructions
+
+ 1. Clone the Repository
+
+```bash
+git clone https://github.com/Dhivyabj/Smart-resume-analyzer.git
+cd Smart-resume-analyzer
+
+
+
+
+
+
