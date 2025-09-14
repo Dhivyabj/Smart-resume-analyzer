@@ -25,6 +25,26 @@ Local Setup Instructions
 git clone https://github.com/Dhivyabj/Smart-resume-analyzer.git
 cd Smart-resume-analyzer
 
+Create .env Files
+Create a .env file in both frontend/ and backend/ folders:
+frontend/.env
+VITE_API_URL=http://localhost:8000
+
+
+backend/.env
+GEMINI_API_KEY=your-api-key-here
+
+
+Future Enhancements
+-  Resume scoring system
+-  Export analysis as PDF
+-  User login and resume history
+-  Multi-language support
+
+
+
+
+
 
 
 
